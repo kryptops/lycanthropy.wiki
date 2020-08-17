@@ -1,3 +1,19 @@
+## Intro to the Interface
+
+When you run lytty.py, the following xterm window will pop up:
+
+![](https://raw.githubusercontent.com/kryptops/lycanthropy/master/images/wolfmon.PNG) 
+
+This is wolfmon, which acts as an output window for the server to keep verbose output separate from the rest of the cli.
+
+Return to the window where you ran lytty in the first place. After another second or two this banner should appear:
+
+![](https://github.com/kryptops/lycanthropy/blob/master/images/lytty_prompt.PNG?raw=true)
+
+Enter <your username>@<ip of api server>. You will then be prompted for your password, which is masked. If everything goes well, you should get another prompt in the main 'console' view. Run help to see the commands available for your current view.
+
+![](https://github.com/kryptops/lycanthropy/blob/master/images/lytty_help.PNG?raw=true)
+
 ## Setting up the CLI
 
 Once you have installed the server, you will need to add a first operator and campaign. Login with the admin credentials you created during server setup and complete the following steps
