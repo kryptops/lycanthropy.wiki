@@ -10,7 +10,7 @@ Return to the window where you ran lytty in the first place. After another secon
 
 ![](https://github.com/kryptops/lycanthropy/blob/master/images/lytty_prompt.PNG?raw=true)
 
-Enter <your username>@<ip of api server>. You will then be prompted for your password, which is masked. If everything goes well, you should get another prompt in the main 'console' view. Run help to see the commands available for your current view.
+Enter \<your username\>@\<ip of api server\>. You will then be prompted for your password, which is masked. If everything goes well, you should get another prompt in the main 'console' view. Run help to see the commands available for your current view.
 
 ![](https://github.com/kryptops/lycanthropy/blob/master/images/lytty_help.PNG?raw=true)
 
