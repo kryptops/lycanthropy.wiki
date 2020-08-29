@@ -29,3 +29,5 @@ If the next build is in queued instead of finished, the gradle build is in progr
 
 Lycanthropy currently does not support deployment over the ns daemon. It is recommended that you deploy the agent embedded in a dropper if you are concerned about your ability to reach out over HTTP/S.
 
+It is best practice to deploy agents in a 1-to-1 configuration. The deployment config is designed to randomize encryption settings and C2 passwords by build to complicate compromise and detection scenarios. Additionally, agent builds currently do not support multiple simultaneous deployments of the same build.
+
