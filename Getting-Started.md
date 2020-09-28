@@ -1,3 +1,12 @@
+## DNS Setup
+
+Before running any agents, you'll need to set up DNS. For this you will need two records:
+
+1. A record for your NS server. This is an A record that points directly at your DNS listener.
+2. A record targeting your NS server. This is an NS record that points to the A record for your DNS listener.
+
+Additionally, you may have to deactivate existing DNS services and change any loopback entries in the resolv.conf file to point to a trusted public dns server.
+
 ## Intro to the Interface
 
 When you run lytty.py, the following xterm window will pop up:
