@@ -1,4 +1,4 @@
-## Recommended Minimum System Settings
+## Tested / Recommended Minimum System Settings
 
  - Ubuntu 18 Server
  - Route53 (for the DNS relay)
