@@ -9,13 +9,13 @@ Additionally, you may have to deactivate existing DNS services and change any lo
 
 ## Intro to the Interface
 
-When you run lytty.py, the following xterm window will pop up:
+Before you run lytty, you will need to run wolfmon.py to receive command output.
 
 ![](https://raw.githubusercontent.com/kryptops/lycanthropy/master/images/wolfmon.PNG) 
 
 This is wolfmon, which acts as an output window for the server to keep verbose output separate from the rest of the cli.
 
-Return to the window where you ran lytty in the first place. After another second or two this banner should appear:
+Run lytty in another window.
 
 ![](https://github.com/kryptops/lycanthropy/blob/master/images/lytty_prompt.PNG?raw=true)
 
