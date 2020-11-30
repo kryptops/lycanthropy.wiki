@@ -1,5 +1,5 @@
 ## Control - Generic / Core Execution Components
-# Subcommands
+### Subcommands
 
 * agent.halt - stops running agent
 * agent.listmod - lists available modules to push to agent
@@ -20,7 +20,7 @@
 
 
 ## Windows - Windows Post Exploitation
-# Subcommands
+### Subcommands
 
 * asynckeystate.logger - starts User32.GetAsyncKeyState keylogger in background
 * wmi.autorun - lists configured autoruns
@@ -33,7 +33,7 @@
 * wmi.user - lists local user accounts
 
 ## Posix - Linux Post Exploitation
-# Subcommands
+### Subcommands
 
 * system.groups - lists local groups
 * system.netstat - lists active connections
