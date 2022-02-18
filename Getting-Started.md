@@ -7,6 +7,8 @@ Before running any agents, you'll need to set up DNS. For this you will need two
 
 Additionally, you may have to deactivate existing DNS services and change any loopback entries in the resolv.conf file to point to a trusted public dns server.
 
+NOTE: sometimes, the agent will be unable to call back in linux if systemd-resolved is disabled. I've also observed that my home router doesn't seem to allow it to properly communicate with dns. 
+
 ## Intro to the Interface
 
 Before you run lytty, you will need to run wolfmon.py to receive command output.
